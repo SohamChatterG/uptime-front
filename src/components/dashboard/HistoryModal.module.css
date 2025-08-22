@@ -1,0 +1,169 @@
+.historyContainer {
+    max-height: 40vh;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+}
+
+.historyList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.historyItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #374151;
+    padding: 0.75rem;
+    border-radius: 0.375rem;
+}
+
+.historyItemMain {
+    display: flex;
+    align-items: center;
+}
+
+.iconUp {
+    color: #4ade80;
+    margin-right: 0.75rem;
+    flex-shrink: 0;
+}
+
+.iconDown {
+    color: #f87171;
+    margin-right: 0.75rem;
+    flex-shrink: 0;
+}
+
+.historyDate {
+    font-weight: 500;
+    color: var(--color-text-main);
+}
+
+.historyStatus {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+}
+
+.historyResponseTime {
+    font-size: 0.875rem;
+    font-family: monospace;
+    color: var(--color-text-main);
+}
+
+.noHistory {
+    text-align: center;
+    color: var(--color-text-muted);
+    padding: 2rem 0;
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.statCard {
+    background-color: #374151;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.statIcon {
+    background-color: rgba(79, 70, 229, 0.2);
+    color: #a5b4fc;
+    border-radius: 9999px;
+    padding: 0.75rem;
+    margin-right: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.statLabel {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+}
+
+.statValue {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text-main);
+}
+
+/* --- ✨ NEW STYLES BELOW --- */
+
+.chartsGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    /* Default to single column on mobile */
+    gap: 2rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* On medium screens (768px) and up, go to two columns */
+@media (min-width: 768px) {
+    .chartsGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.chartTitle {
+    text-align: center;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    margin-bottom: 0.5rem;
+}
+
+.historyTitle {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-top: 2rem;
+    /* Add more space above the list */
+    margin-bottom: 0.75rem;
+    color: var(--color-text-main);
+}
+
+
+.chartToggleContainer {
+    display: flex;
+    justify-content: center;
+    background-color: #374151;
+    /* gray-700 */
+    border-radius: 0.5rem;
+    padding: 0.25rem;
+    margin-top: 1.5rem;
+}
+
+.chartToggleButton {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    transition: all 0.2s ease-in-out;
+}
+
+.chartToggleButton.active {
+    background-color: var(--color-surface);
+    color: var(--color-text-main);
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+.chartDisplayArea {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
